@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SRM DEVs es un equipo de desarrollo web que crea sitios accesibles y funcionales para negocios e instituciones locales de Santa Cruz de la Sierra.">
+  <title>SRM DEVs | Desarrollo web en Santa Cruz de la Sierra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-current="page">
+        <img src="img/logo-srm-devs.png" alt="SRM DEVs, ir al inicio" width="141" height="36">
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+          <li><a href="servicios.html" class="nav__link">Servicios</a></li>
+          <li><a href="como-trabajamos.html" class="nav__link">Cómo trabajamos</a></li>
+          <li><a href="contacto.html" class="nav__link nav__link--cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Tres apellidos detrás de cada proyecto.</h1>
+          <p class="hero__text">Somos un equipo de desarrollo web que crea sitios accesibles y funcionales para negocios e instituciones locales de Santa Cruz de la Sierra.</p>
+          <div class="hero__actions">
+            <a href="contacto.html" class="btn btn--dark">Hablemos de tu proyecto</a>
+            <a href="servicios.html" class="link">Ver servicios</a>
+          </div>
+        </div>
+        <div class="img-ph hero__img" role="img" aria-label="Imagen principal"><img src="img/Trabajo-en-equipo-scaled.jpg" alt="" class="img-ph__label"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <h2 class="section__title">Un equipo pequeño que responde por lo que entrega</h2>
+        <div class="split__body">
+          <p>SRM son las iniciales de nuestros apellidos: Serrano, Ruiz y Moreno. Elegimos ese nombre porque cada sitio que publicamos lleva la firma de las tres personas que lo construyen, y con ellas tratas durante todo el proyecto.</p>
+          <p>Nuestra misión es desarrollar soluciones web accesibles, funcionales y de calidad que ayuden a negocios e instituciones locales a comunicar lo que hacen y a crecer.</p>
+          <a href="nosotros.html" class="link">Conoce al equipo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--platinum">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Qué hacemos</h2>
+          <a href="servicios.html" class="link">Detalle de cada servicio</a>
+        </div>
+
+        <ul class="service-list">
+          <li class="service-list__item">
+            <h3>Sitios web institucionales</h3>
+            <p>Páginas claras, organizadas según lo que su público necesita saber.</p>
+          </li>
+          <li class="service-list__item">
+            <h3>Diseño y experiencia móvil</h3>
+            <p>Wireframes en Figma y diseño adaptable a celular, tablet y computadora.</p>
+          </li>
+          <li class="service-list__item">
+            <h3>Visibilidad y contacto</h3>
+            <p>SEO básico, ubicación en Google Maps y botón directo a WhatsApp.</p>
+          </li>
+          <li class="service-list__item">
+            <h3>Calidad y publicación</h3>
+            <p>Validación W3C, pruebas en varios dispositivos y puesta en línea.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container media-split">
+        <div class="img-ph media-split__img" role="img" aria-label="Imagen del equipo trabajando"><img src="img/equipo-definiendo.jpg" alt="Imagen del equipo trabajando" class="img-ph__label"></div>
+        <div>
+          <h2 class="section__title">Trabajamos por etapas y con roles definidos</h2>
+          <p>Organizamos cada proyecto en un tablero Kanban, así sabes en qué etapa está tu sitio y quién se encarga de cada parte. Yahir coordina y planifica, Jorge construye las interfaces y Estefany define los criterios de aceptación y valida que todo funcione. Los tres participamos en el desarrollo, la revisión y las pruebas.</p>
+          <a href="como-trabajamos.html" class="link link--light">Cómo trabajamos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container media-split media-split--reverse">
+        <div class="img-ph media-split__img" role="img" aria-label="Imagen del primer proyecto"><img src="img/desing.jpg" alt="Imagen del primer proyecto" class="img-ph__label"></div>
+        <div>
+          <h2 class="section__title">Nuestro primer proyecto</h2>
+          <p>Es un portal institucional para un centro de apoyo escolar en Santa Cruz. El objetivo es que las familias encuentren en un solo lugar la información que hoy reciben por partes: qué ofrece el centro, cómo inscribirse y cómo comunicarse con él.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <h2 class="cta__title">¿Tienes un proyecto en mente?</h2>
+          <p>Cuéntanos qué necesita tu negocio o institución y coordinamos una primera conversación para entender el alcance.</p>
+        </div>
+        <a href="contacto.html" class="btn btn--light">Escríbenos</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="img/logo-srm-devs.png" alt="SRM DEVs" width="141" height="36">
+        <p>Desarrollo web para negocios e instituciones de Santa Cruz de la Sierra.</p>
+      </div>
+
+      <nav aria-label="Navegación del pie de página">
+        <ul class="footer__nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="como-trabajamos.html">Cómo trabajamos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contact">
+        <p>+591 70000000</p>
+        <p>contacto@srmdevs.com</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> SRM DEVs, de Serrano, Ruiz y Moreno.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

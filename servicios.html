@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SRM DEVs es un equipo de desarrollo web que crea sitios accesibles y funcionales para negocios e instituciones locales de Santa Cruz de la Sierra.">
+  <title>Servicios | SRM DEVs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="img/logo-srm-devs.png" alt="SRM DEVs, ir al inicio" width="141" height="36">
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+          <li><a href="servicios.html" class="nav__link" aria-current="page">Servicios</a></li>
+          <li><a href="como-trabajamos.html" class="nav__link">Cómo trabajamos</a></li>
+          <li><a href="contacto.html" class="nav__link nav__link--cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-header__title">Servicios</h1>
+        <p class="page-header__intro">Acompañamos a negocios e instituciones desde la organización del contenido hasta la publicación del sitio.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container services">
+      <article class="service">
+        <div class="img-ph service__img" role="img" aria-label="Imagen de sitio institucional"><span class="img-ph__label">[ Imagen de sitio institucional ]</span></div>
+        <div class="service__body">
+          <h2 class="service__title">Sitios web institucionales</h2>
+          <p>Diseñamos páginas claras, organizadas según lo que su público necesita saber. Antes de escribir código revisamos con ustedes qué información buscan sus visitantes y en qué orden conviene presentarla.</p>
+          <ul class="checklist">
+            <li>Estructura de páginas según su público</li>
+            <li>Contenido organizado y fácil de recorrer</li>
+            <li>Sitio accesible y funcional</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service service--reverse">
+        <div class="img-ph service__img" role="img" aria-label="Imagen de diseño en Figma"><span class="img-ph__label">[ Imagen de diseño en Figma ]</span></div>
+        <div class="service__body">
+          <h2 class="service__title">Diseño y experiencia móvil</h2>
+          <p>Hacemos wireframes en Figma para acordar la estructura antes del desarrollo. El diseño final se adapta a celular, tablet y computadora, porque buena parte de su público llegará desde el teléfono.</p>
+          <ul class="checklist">
+            <li>Wireframes en Figma</li>
+            <li>Diseño adaptable a celular, tablet y computadora</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service">
+        <div class="img-ph service__img" role="img" aria-label="Imagen de ubicación y contacto"><span class="img-ph__label">[ Imagen de ubicación y contacto ]</span></div>
+        <div class="service__body">
+          <h2 class="service__title">Visibilidad y contacto</h2>
+          <p>Preparamos el sitio para que lo encuentren y para que contactarlos sea sencillo: configuramos un SEO básico, mostramos su ubicación en Google Maps y agregamos un botón directo a WhatsApp.</p>
+          <ul class="checklist">
+            <li>SEO básico</li>
+            <li>Ubicación en Google Maps</li>
+            <li>Botón directo a WhatsApp</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service service--reverse">
+        <div class="img-ph service__img" role="img" aria-label="Imagen de pruebas en dispositivos"><span class="img-ph__label">[ Imagen de pruebas en dispositivos ]</span></div>
+        <div class="service__body">
+          <h2 class="service__title">Calidad y publicación</h2>
+          <p>Antes de publicar validamos el código con las herramientas del W3C y probamos el sitio en varios dispositivos. Cuando todo funciona como se acordó, lo ponemos en línea.</p>
+          <ul class="checklist">
+            <li>Validación W3C</li>
+            <li>Pruebas en varios dispositivos</li>
+            <li>Puesta en línea</li>
+          </ul>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="section section--platinum">
+      <div class="container split">
+        <h2 class="section__title">Tecnologías que usamos</h2>
+        <div class="split__body">
+          <p>Construimos los sitios con HTML5, CSS3, Tailwind CSS y JavaScript, y llevamos el control de versiones con Git y GitHub. Son herramientas estándar, lo que facilita mantener el sitio en el tiempo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <h2 class="cta__title">¿Tienes un proyecto en mente?</h2>
+          <p>Cuéntanos qué necesita tu negocio o institución y coordinamos una primera conversación para entender el alcance.</p>
+        </div>
+        <a href="contacto.html" class="btn btn--light">Escríbenos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="img/logo-srm-devs.png" alt="SRM DEVs" width="141" height="36">
+        <p>Desarrollo web para negocios e instituciones de Santa Cruz de la Sierra.</p>
+      </div>
+
+      <nav aria-label="Navegación del pie de página">
+        <ul class="footer__nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="como-trabajamos.html">Cómo trabajamos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contact">
+        <p>[Teléfono o WhatsApp]</p>
+        <p>[Correo electrónico]</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> SRM DEVs, de Serrano, Ruiz y Moreno.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

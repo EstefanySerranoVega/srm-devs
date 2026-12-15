@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SRM DEVs es un equipo de desarrollo web que crea sitios accesibles y funcionales para negocios e instituciones locales de Santa Cruz de la Sierra.">
+  <title>Contacto | SRM DEVs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="img/logo-srm-devs.png" alt="SRM DEVs, ir al inicio" width="141" height="36">
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+          <li><a href="servicios.html" class="nav__link">Servicios</a></li>
+          <li><a href="como-trabajamos.html" class="nav__link">Cómo trabajamos</a></li>
+          <li><a href="contacto.html" class="nav__link nav__link--cta" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-header__title">Contacto</h1>
+        <p class="page-header__intro">Cuéntanos qué necesita tu negocio o institución. Te responderemos para coordinar una conversación y entender el alcance del proyecto.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact">
+        <form class="form" id="contactForm" novalidate>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+              <span class="form__error" aria-live="polite"></span>
+            </div>
+            <div class="form__field">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" autocomplete="email" required>
+              <span class="form__error" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="form__field">
+            <label for="organizacion">Negocio o institución (opcional)</label>
+            <input type="text" id="organizacion" name="organizacion" autocomplete="organization">
+            <span class="form__error" aria-live="polite"></span>
+          </div>
+          <div class="form__field">
+            <label for="mensaje">¿Qué necesitas?</label>
+            <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+            <span class="form__error" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn--dark">Enviar mensaje</button>
+          <p class="form__status" id="formStatus" role="status"></p>
+        </form>
+
+        <aside class="contact__info">
+          <h2 class="contact__title">Otras formas de contactarnos</h2>
+          <dl>
+            <dt>WhatsApp</dt>
+            <dd>+591 70000000</dd>
+            <dt>Correo</dt>
+            <dd>contacto@srmdevs.com</dd>
+            <dt>Ubicación</dt>
+            <dd>Santa Cruz de la Sierra, Bolivia</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="img/logo-srm-devs.png" alt="SRM DEVs" width="141" height="36">
+        <p>Desarrollo web para negocios e instituciones de Santa Cruz de la Sierra.</p>
+      </div>
+
+      <nav aria-label="Navegación del pie de página">
+        <ul class="footer__nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="como-trabajamos.html">Cómo trabajamos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contact">
+        <p>+591 70000000</p>
+        <p>contacto@srmdevs.com</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> SRM DEVs, de Serrano, Ruiz y Moreno.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

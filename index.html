@@ -5,146 +5,295 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="SRM DEVs es un equipo de desarrollo web que crea sitios accesibles y funcionales para negocios e instituciones locales de Santa Cruz de la Sierra.">
   <title>SRM DEVs | Desarrollo web en Santa Cruz de la Sierra</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="font-sans antialiased bg-white text-navy dark:bg-navy dark:text-platinum transition-colors duration-200">
 
-  <header class="header">
-    <div class="container header__inner">
-      <a href="index.html" class="header__logo">
-        <img src="img/logo-srm-devs.png" alt="SRM DEVs, ir al inicio" width="141" height="36">
+  <!-- ==================== HEADER ==================== -->
+  <header class="sticky top-0 z-50 border-b border-steel/20 dark:border-platinum/12 bg-white/90 dark:bg-navy/90 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center shrink-0">
+        <img src="img/logo-srm-devs.png" alt="SRM DEVs, ir al inicio" width="141" height="36" class="h-9 w-auto dark:brightness-0 dark:invert transition">
       </a>
 
-      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="nav" id="nav" aria-label="Navegación principal">
-        <ul class="nav__list">
-          <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
-          <li><a href="servicios.html" class="nav__link">Servicios</a></li>
-          <li><a href="como-trabajamos.html" class="nav__link">Cómo trabajamos</a></li>
-          <li><a href="contacto.html" class="nav__link nav__link--cta">Contacto</a></li>
-        </ul>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-steel dark:text-digital" aria-label="Navegación principal">
+        <a href="nosotros.html" class="hover:text-navy dark:hover:text-white transition">Nosotros</a>
+        <a href="servicios.html" class="hover:text-navy dark:hover:text-white transition">Servicios</a>
+        <a href="como-trabajamos.html" class="hover:text-navy dark:hover:text-white transition">Cómo trabajamos</a>
+        <a href="contacto.html" class="px-5 py-2.5 rounded-full bg-navy text-white dark:bg-platinum dark:text-navy font-semibold hover:opacity-90 transition">Contacto</a>
       </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="themeBtn" type="button" class="cursor-pointer h-9 px-3 rounded-full border border-steel/30 dark:border-platinum/20 text-xs font-medium text-steel dark:text-platinum hover:bg-platinum/50 dark:hover:bg-navy-card transition" aria-label="Cambiar entre tema claro y oscuro">
+          Oscuro
+        </button>
+        <button id="navToggle" type="button" class="md:hidden cursor-pointer w-10 h-10 rounded-full border border-steel/30 dark:border-platinum/20 flex items-center justify-center text-base text-navy dark:text-platinum hover:bg-platinum/50 dark:hover:bg-navy-card transition" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+          ☰
+        </button>
+      </div>
     </div>
+
+    <nav id="mobileNav" class="hidden md:hidden border-t border-steel/15 dark:border-platinum/10 bg-white dark:bg-navy px-5 py-4" aria-label="Navegación móvil">
+      <ul class="flex flex-col gap-3 text-sm font-medium text-steel dark:text-digital">
+        <li><a href="nosotros.html" class="block py-1.5 hover:text-navy dark:hover:text-white">Nosotros</a></li>
+        <li><a href="servicios.html" class="block py-1.5 hover:text-navy dark:hover:text-white">Servicios</a></li>
+        <li><a href="como-trabajamos.html" class="block py-1.5 hover:text-navy dark:hover:text-white">Cómo trabajamos</a></li>
+        <li><a href="contacto.html" class="block py-1.5 font-semibold text-navy dark:text-white">Contacto</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero__inner">
-        <div class="hero__content">
-          <h1 class="hero__title">Tres apellidos detrás de cada proyecto.</h1>
-          <p class="hero__text">Somos un equipo de desarrollo web que crea sitios accesibles y funcionales para negocios e instituciones locales de Santa Cruz de la Sierra.</p>
-          <div class="hero__actions">
-            <a href="contacto.html" class="btn btn--dark">Hablemos de tu proyecto</a>
-            <a href="servicios.html" class="link">Ver servicios</a>
+    <!-- ==================== HERO ==================== -->
+    <section class="py-16 sm:py-24 border-b border-steel/15 dark:border-platinum/10">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-6">
+          <p class="font-mono-tech text-xs uppercase tracking-[0.18em] text-steel dark:text-digital mb-4">
+            Santa Cruz de la Sierra · Desarrollo Web
+          </p>
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight leading-[1.08] text-navy dark:text-white mb-5">
+            Tres apellidos detrás de cada proyecto.
+          </h1>
+          <p class="text-base sm:text-lg text-steel dark:text-platinum/80 leading-relaxed mb-8">
+            Somos un equipo de desarrollo web que crea sitios accesibles y funcionales para negocios e instituciones locales de Santa Cruz de la Sierra.
+          </p>
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="contacto.html" class="px-7 py-3.5 rounded-full bg-navy text-white dark:bg-platinum dark:text-navy text-sm font-semibold hover:opacity-90 transition">
+              Hablemos de tu proyecto
+            </a>
+            <a href="servicios.html" class="text-sm font-semibold text-navy dark:text-platinum underline underline-offset-4 decoration-steel/50 hover:decoration-navy dark:hover:decoration-white transition">
+              Ver servicios →
+            </a>
           </div>
         </div>
-        <div class="img-ph hero__img"><img src="img/Trabajo-en-equipo-scaled.jpg" alt="Equipo de SRM DEVs trabajando en conjunto"></div>
-      </div>
-    </section>
 
-    <section class="section">
-      <div class="container split">
-        <h2 class="section__title">Un equipo pequeño que responde por lo que entrega</h2>
-        <div class="split__body">
-          <p>SRM son las iniciales de nuestros apellidos: Serrano, Ruiz y Moreno. Elegimos ese nombre porque cada sitio que publicamos lleva la firma de las tres personas que lo construyen, y con ellas tratas durante todo el proyecto.</p>
-          <p>Nuestra misión es desarrollar soluciones web accesibles, funcionales y de calidad que ayuden a negocios e instituciones locales a comunicar lo que hacen y a crecer.</p>
-          <a href="nosotros.html" class="link">Conoce al equipo</a>
+        <div class="lg:col-span-6">
+          <div class="overflow-hidden rounded-2xl border border-steel/20 dark:border-platinum/12 shadow-lg">
+            <img src="img/Trabajo-en-equipo-scaled.jpg" alt="Equipo de SRM DEVs trabajando en conjunto" class="w-full h-auto object-cover aspect-[16/11]">
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--platinum">
-      <div class="container">
-        <div class="section__head">
-          <h2 class="section__title">Qué hacemos</h2>
-          <a href="servicios.html" class="link">Detalle de cada servicio</a>
-        </div>
-
-        <ul class="service-list">
-          <li class="service-list__item">
-            <h3>Sitios web institucionales</h3>
-            <p>Páginas claras, organizadas según lo que su público necesita saber.</p>
-          </li>
-          <li class="service-list__item">
-            <h3>Diseño y experiencia móvil</h3>
-            <p>Wireframes en Figma y diseño adaptable a celular, tablet y computadora.</p>
-          </li>
-          <li class="service-list__item">
-            <h3>Visibilidad y contacto</h3>
-            <p>SEO básico, ubicación en Google Maps y botón directo a WhatsApp.</p>
-          </li>
-          <li class="service-list__item">
-            <h3>Calidad y publicación</h3>
-            <p>Validación W3C, pruebas en varios dispositivos y puesta en línea.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section--dark">
-      <div class="container media-split">
-        <div class="img-ph media-split__img"><img src="img/equipo-definiendo.jpg" alt="Imagen del equipo trabajando"></div>
-        <div>
-          <h2 class="section__title">Trabajamos por etapas y con roles definidos</h2>
-          <p>Organizamos cada proyecto en un tablero Kanban, así sabes en qué etapa está tu sitio y quién se encarga de cada parte. Yahir coordina y planifica, Jorge construye las interfaces y Estefany define los criterios de aceptación y valida que todo funcione. Los tres participamos en el desarrollo, la revisión y las pruebas.</p>
-          <a href="como-trabajamos.html" class="link link--light">Cómo trabajamos</a>
+    <!-- ==================== QUIÉNES SOMOS ==================== -->
+    <section class="py-16 sm:py-20 border-b border-steel/15 dark:border-platinum/10">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <h2 class="lg:col-span-5 font-display text-3xl sm:text-4xl font-semibold tracking-tight leading-tight text-navy dark:text-white">
+          Un equipo pequeño que responde por lo que entrega
+        </h2>
+        <div class="lg:col-span-7 space-y-4 text-base text-steel dark:text-platinum/80 leading-relaxed">
+          <p>
+            SRM son las iniciales de nuestros apellidos: Serrano, Ruiz y Moreno. Elegimos ese nombre porque cada sitio que publicamos lleva la firma de las tres personas que lo construyen, y con ellas tratas durante todo el proyecto.
+          </p>
+          <p>
+            Nuestra misión es desarrollar soluciones web accesibles, funcionales y de calidad que ayuden a negocios e instituciones locales a comunicar lo que hacen y a crecer.
+          </p>
+          <p class="pt-2">
+            <a href="nosotros.html" class="text-sm font-semibold text-navy dark:text-white underline underline-offset-4 decoration-steel/50 hover:decoration-navy dark:hover:decoration-white transition">
+              Conoce al equipo →
+            </a>
+          </p>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container media-split media-split--reverse">
-        <div class="img-ph media-split__img"><img src="img/desing.jpg" alt="Imagen del primer proyecto"></div>
-        <div>
-          <h2 class="section__title">Nuestro primer proyecto</h2>
-          <p>Es un portal institucional para un centro de apoyo escolar en Santa Cruz. El objetivo es que las familias encuentren en un solo lugar la información que hoy reciben por partes: qué ofrece el centro, cómo inscribirse y cómo comunicarse con él.</p>
+    <!-- ==================== CARRUSEL AUTOMOVIBLE DE SERVICIOS ==================== -->
+    <section class="py-16 sm:py-20 bg-platinum/45 dark:bg-navy-soft border-b border-steel/15 dark:border-platinum/10">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="font-mono-tech text-xs uppercase tracking-[0.18em] text-steel dark:text-digital mb-2">Qué hacemos</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-navy dark:text-white">
+              Nuestros servicios paso a paso
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button id="srmPrev" type="button" class="cursor-pointer w-10 h-10 rounded-full border border-steel/30 dark:border-platinum/20 flex items-center justify-center hover:bg-white dark:hover:bg-navy-card transition" aria-label="Servicio anterior">
+              ←
+            </button>
+            <button id="srmNext" type="button" class="cursor-pointer w-10 h-10 rounded-full border border-steel/30 dark:border-platinum/20 flex items-center justify-center hover:bg-white dark:hover:bg-navy-card transition" aria-label="Siguiente servicio">
+              →
+            </button>
+            <button id="srmPause" type="button" class="cursor-pointer h-10 px-3.5 rounded-full border border-steel/30 dark:border-platinum/20 font-mono-tech text-xs text-steel dark:text-digital hover:bg-white dark:hover:bg-navy-card transition">
+              Pausar
+            </button>
+          </div>
+        </div>
+
+        <article id="srmCarousel" class="rounded-2xl border border-steel/20 dark:border-platinum/12 bg-white dark:bg-navy overflow-hidden shadow-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-6 bg-platinum/30 dark:bg-navy-card overflow-hidden">
+              <img id="srmSlideImg" src="img/1.jpeg" alt="Diseño de sitio web institucional" class="w-full h-full object-cover min-h-[260px] max-h-[380px]">
+            </div>
+
+            <div class="lg:col-span-6 p-7 sm:p-9 flex flex-col justify-between" aria-live="polite">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span id="srmSlideTag" class="font-mono-tech text-xs uppercase tracking-wider text-steel dark:text-digital">01 / Sitios institucionales</span>
+                  <span id="srmSlideCount" class="font-mono-tech text-xs text-steel/70 dark:text-digital/70">1 / 4</span>
+                </div>
+                <h3 id="srmSlideTitle" class="font-display text-2xl sm:text-3xl font-semibold text-navy dark:text-white mb-3">
+                  Sitios web institucionales
+                </h3>
+                <p id="srmSlideDesc" class="text-sm sm:text-base text-steel dark:text-platinum/80 leading-relaxed mb-5">
+                  Diseñamos páginas claras y organizadas según lo que tu público necesita saber, con estructura HTML5 semántica y fácil navegación.
+                </p>
+                <ul id="srmSlidePoints" class="space-y-1.5 text-sm text-navy dark:text-platinum/90 mb-7"></ul>
+              </div>
+
+              <div>
+                <a href="servicios.html" class="inline-flex items-center gap-2 text-sm font-semibold text-navy dark:text-white underline underline-offset-4 decoration-steel/50 hover:decoration-navy dark:hover:decoration-white">
+                  Ver detalle de todos los servicios →
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-steel/15 dark:divide-platinum/10 border-t border-steel/15 dark:border-platinum/10 bg-[#F7F8F6] dark:bg-navy-soft">
+            <button data-slide="0" type="button" class="srm-tab cursor-pointer text-left p-4 relative overflow-hidden transition hover:bg-platinum/50 dark:hover:bg-navy-card">
+              <div class="absolute top-0 left-0 right-0 h-0.5 bg-steel/20 dark:bg-platinum/10" aria-hidden="true"><div class="srm-bar h-full bg-navy dark:bg-platinum"></div></div>
+              <p class="font-mono-tech text-[10px] text-steel dark:text-digital">01</p>
+              <p class="text-xs sm:text-sm font-semibold text-navy dark:text-white mt-0.5">Sitios institucionales</p>
+            </button>
+            <button data-slide="1" type="button" class="srm-tab cursor-pointer text-left p-4 relative overflow-hidden transition hover:bg-platinum/50 dark:hover:bg-navy-card">
+              <div class="absolute top-0 left-0 right-0 h-0.5 bg-steel/20 dark:bg-platinum/10" aria-hidden="true"><div class="srm-bar h-full bg-navy dark:bg-platinum"></div></div>
+              <p class="font-mono-tech text-[10px] text-steel dark:text-digital">02</p>
+              <p class="text-xs sm:text-sm font-semibold text-navy dark:text-white mt-0.5">Diseño móvil</p>
+            </button>
+            <button data-slide="2" type="button" class="srm-tab cursor-pointer text-left p-4 relative overflow-hidden transition hover:bg-platinum/50 dark:hover:bg-navy-card">
+              <div class="absolute top-0 left-0 right-0 h-0.5 bg-steel/20 dark:bg-platinum/10" aria-hidden="true"><div class="srm-bar h-full bg-navy dark:bg-platinum"></div></div>
+              <p class="font-mono-tech text-[10px] text-steel dark:text-digital">03</p>
+              <p class="text-xs sm:text-sm font-semibold text-navy dark:text-white mt-0.5">Visibilidad y contacto</p>
+            </button>
+            <button data-slide="3" type="button" class="srm-tab cursor-pointer text-left p-4 relative overflow-hidden transition hover:bg-platinum/50 dark:hover:bg-navy-card">
+              <div class="absolute top-0 left-0 right-0 h-0.5 bg-steel/20 dark:bg-platinum/10" aria-hidden="true"><div class="srm-bar h-full bg-navy dark:bg-platinum"></div></div>
+              <p class="font-mono-tech text-[10px] text-steel dark:text-digital">04</p>
+              <p class="text-xs sm:text-sm font-semibold text-navy dark:text-white mt-0.5">Calidad W3C</p>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CINTA CONTINUA DE HERRAMIENTAS ==================== -->
+    <section class="marquee-wrap overflow-hidden py-4 border-b border-steel/15 dark:border-platinum/10 bg-white dark:bg-navy" aria-label="Herramientas del equipo">
+      <div class="marquee-track items-center gap-10 font-mono-tech text-xs uppercase tracking-[0.2em] text-steel dark:text-digital">
+        <span>HTML5 Semántico</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span>CSS3</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span>Tailwind CSS v4</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span>JavaScript</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span>Figma</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span>Tablero Kanban</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span>Validación W3C</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span>Git &amp; GitHub</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span aria-hidden="true">HTML5 Semántico</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span aria-hidden="true">CSS3</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span aria-hidden="true">Tailwind CSS v4</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span aria-hidden="true">JavaScript</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span aria-hidden="true">Figma</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span aria-hidden="true">Tablero Kanban</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span aria-hidden="true">Validación W3C</span><span class="opacity-40" aria-hidden="true">/</span>
+        <span aria-hidden="true">Git &amp; GitHub</span><span class="opacity-40" aria-hidden="true">/</span>
+      </div>
+    </section>
+
+    <!-- ==================== METODOLOGÍA (SECCIÓN OSCURA) ==================== -->
+    <section class="py-16 sm:py-20 bg-navy text-white">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6 overflow-hidden rounded-2xl border border-platinum/15">
+          <img src="img/equipo-definiendo.jpg" alt="Equipo de SRM DEVs planificando un proyecto" loading="lazy" class="w-full h-auto object-cover aspect-[16/11]">
+        </div>
+        <div class="lg:col-span-6 space-y-5">
+          <p class="font-mono-tech text-xs uppercase tracking-[0.18em] text-digital">Metodología Kanban</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight leading-tight">
+            Trabajamos por etapas y con roles definidos
+          </h2>
+          <p class="text-base text-platinum/80 leading-relaxed">
+            Organizamos cada proyecto en un tablero Kanban, así sabes en qué etapa está tu sitio y quién se encarga de cada parte. Yahir coordina y planifica, Jorge construye las interfaces y Estefany define los criterios de aceptación y valida que todo funcione. Los tres participamos en el desarrollo, la revisión y las pruebas.
+          </p>
+          <p class="pt-1">
+            <a href="como-trabajamos.html" class="text-sm font-semibold text-platinum underline underline-offset-4 decoration-digital hover:text-white transition">
+              Cómo trabajamos →
+            </a>
+          </p>
         </div>
       </div>
     </section>
 
-    <section class="cta">
-      <div class="container cta__inner">
-        <div>
-          <h2 class="cta__title">¿Tienes un proyecto en mente?</h2>
-          <p>Cuéntanos qué necesita tu negocio o institución y coordinamos una primera conversación para entender el alcance.</p>
+    <!-- ==================== PRIMER PROYECTO ==================== -->
+    <section class="py-16 sm:py-20 border-b border-steel/15 dark:border-platinum/10">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6 space-y-5 order-2 lg:order-1">
+          <p class="font-mono-tech text-xs uppercase tracking-[0.18em] text-steel dark:text-digital">Caso en curso · Proyecto Socioformativo</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-navy dark:text-white">
+            Nuestro primer proyecto
+          </h2>
+          <p class="text-base text-steel dark:text-platinum/80 leading-relaxed">
+            Es un portal institucional para un centro de apoyo escolar en Santa Cruz. El objetivo es que las familias encuentren en un solo lugar la información que hoy reciben por partes: qué ofrece el centro, cómo inscribirse y cómo comunicarse con él.
+          </p>
+          <p class="pt-1">
+            <a href="https://centro-de-apoyo.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-navy dark:text-white underline underline-offset-4 decoration-steel/50 hover:decoration-navy dark:hover:decoration-white transition">
+              Ver portal Centro de Apoyo ↗
+            </a>
+          </p>
         </div>
-        <a href="contacto.html" class="btn btn--light">Escríbenos</a>
+        <div class="lg:col-span-6 order-1 lg:order-2 overflow-hidden rounded-2xl border border-steel/20 dark:border-platinum/12">
+          <img src="img/desing.jpg" alt="Boceto y diseño del portal para centro de apoyo escolar" loading="lazy" class="w-full h-auto object-cover aspect-[16/11]">
+        </div>
       </div>
     </section>
 
+    <!-- ==================== CTA FINAL ==================== -->
+    <section class="py-16 bg-steel text-white">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div class="max-w-xl">
+          <h2 class="font-display text-3xl font-semibold tracking-tight mb-2">¿Tienes un proyecto en mente?</h2>
+          <p class="text-sm sm:text-base text-platinum/90">
+            Cuéntanos qué necesita tu negocio o institución y coordinamos una primera conversación para entender el alcance.
+          </p>
+        </div>
+        <a href="contacto.html" class="shrink-0 inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-white text-navy text-sm font-semibold hover:bg-platinum transition">
+          Escríbenos
+        </a>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <img src="img/logo-srm-devs.png" alt="SRM DEVs" width="141" height="36">
-        <p>Desarrollo web para negocios e instituciones de Santa Cruz de la Sierra.</p>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-navy text-platinum border-t border-platinum/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+      <div class="md:col-span-5 space-y-3">
+        <img src="img/logo-srm-devs.png" alt="SRM DEVs" width="141" height="36" class="h-9 w-auto brightness-0 invert">
+        <p class="text-sm text-digital max-w-xs">
+          Desarrollo web para negocios e instituciones de Santa Cruz de la Sierra.
+        </p>
       </div>
 
-      <nav aria-label="Navegación del pie de página">
-        <ul class="footer__nav">
-          <li><a href="index.html">Inicio</a></li>
-          <li><a href="nosotros.html">Nosotros</a></li>
-          <li><a href="servicios.html">Servicios</a></li>
-          <li><a href="como-trabajamos.html">Cómo trabajamos</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
+      <nav class="md:col-span-4" aria-label="Navegación del pie de página">
+        <ul class="space-y-2 text-sm text-platinum/80">
+          <li><a href="index.html" class="hover:text-white transition">Inicio</a></li>
+          <li><a href="nosotros.html" class="hover:text-white transition">Nosotros</a></li>
+          <li><a href="servicios.html" class="hover:text-white transition">Servicios</a></li>
+          <li><a href="como-trabajamos.html" class="hover:text-white transition">Cómo trabajamos</a></li>
+          <li><a href="contacto.html" class="hover:text-white transition">Contacto</a></li>
         </ul>
       </nav>
 
-      <div class="footer__contact">
-        <p>+591 70000000</p>
-        <p>contacto@srmdevs.com</p>
+      <div class="md:col-span-3 space-y-2 text-sm text-platinum/80 font-mono-tech">
+        <p><a href="tel:+59170000000" class="hover:text-white transition">+591 70000000</a></p>
+        <p><a href="mailto:contacto@srmdevs.com" class="hover:text-white transition">contacto@srmdevs.com</a></p>
       </div>
     </div>
 
-    <div class="container footer__bottom">
-      <p>© <span id="year">2026</span> SRM DEVs, de Serrano, Ruiz y Moreno.</p>
+    <div class="border-t border-platinum/10">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-5 text-xs text-digital font-mono-tech">
+        <p>© <span id="year">2026</span> SRM DEVs, de Serrano, Ruiz y Moreno.</p>
+      </div>
     </div>
   </footer>
 

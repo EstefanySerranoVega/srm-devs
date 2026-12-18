@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+/*
+  1. MODO OSCURO POR CLASE (.dark en <html>)
+  Por defecto SRM DEVs inicia en su estética clara original, con opción
+  para alternar a modo oscuro en todas las páginas.
+*/
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  2. IDENTIDAD VISUAL OFICIAL DE SRM DEVs (@theme)
+  Personalizamos Tailwind CSS v4 con la paleta y tipografías del equipo.
+*/
+@theme {
+  --color-navy: #0D1B2A;
+  --color-navy-soft: #132234;
+  --color-navy-card: #17283D;
+  --color-steel: #415A77;
+  --color-digital: #778DA9;
+  --color-platinum: #E0E1DD;
+
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono-tech: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/*
+  3. COMPORTAMIENTO BASE Y ACCESIBILIDAD
+*/
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-steel);
+  outline-offset: 3px;
+}
+
+.dark :focus-visible {
+  outline-color: var(--color-digital);
+}
+
+/*
+  4. ANIMACIONES DEL CARRUSEL Y MARQUEE (@keyframes)
+*/
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes slide-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.progress-fill {
+  transform-origin: left;
+  animation: slide-progress 5s linear forwards;
+}
+
+.carousel-paused .progress-fill {
+  animation-play-state: paused;
+}
+
+/* Estado visual de error en campos del formulario */
+.form__field.has-error input,
+.form__field.has-error textarea {
+  border-color: #b91c1c;
+}
+
+.dark .form__field.has-error input,
+.dark .form__field.has-error textarea {
+  border-color: #f87171;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .marquee-track,
+  .progress-fill {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "srm-devs",
+  "version": "1.0.0",
+  "description": "Sitio web corporativo de SRM DEVs migrado a Tailwind CSS v4",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./src/css/input.css -o ./styles.css --watch",
+    "build": "npx @tailwindcss/cli -i ./src/css/input.css -o ./styles.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

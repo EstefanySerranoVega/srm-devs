@@ -3,114 +3,142 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SRM DEVs es un equipo de desarrollo web que crea sitios accesibles y funcionales para negocios e instituciones locales de Santa Cruz de la Sierra.">
+  <meta name="description" content="Contacta al equipo SRM DEVs en Santa Cruz de la Sierra para desarrollar el sitio web de tu negocio o institución.">
   <title>Contacto | SRM DEVs</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="font-sans antialiased bg-white text-navy dark:bg-navy dark:text-platinum transition-colors duration-200">
 
-  <header class="header">
-    <div class="container header__inner">
-      <a href="index.html" class="header__logo">
-        <img src="img/logo-srm-devs.png" alt="SRM DEVs, ir al inicio" width="141" height="36">
+  <header class="sticky top-0 z-50 border-b border-steel/20 dark:border-platinum/12 bg-white/90 dark:bg-navy/90 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center shrink-0">
+        <img src="img/logo-srm-devs.png" alt="SRM DEVs, ir al inicio" width="141" height="36" class="h-9 w-auto dark:brightness-0 dark:invert transition">
       </a>
 
-      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="nav" id="nav" aria-label="Navegación principal">
-        <ul class="nav__list">
-          <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
-          <li><a href="servicios.html" class="nav__link">Servicios</a></li>
-          <li><a href="como-trabajamos.html" class="nav__link">Cómo trabajamos</a></li>
-          <li><a href="contacto.html" class="nav__link nav__link--cta" aria-current="page">Contacto</a></li>
-        </ul>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-steel dark:text-digital" aria-label="Navegación principal">
+        <a href="nosotros.html" class="hover:text-navy dark:hover:text-white transition">Nosotros</a>
+        <a href="servicios.html" class="hover:text-navy dark:hover:text-white transition">Servicios</a>
+        <a href="como-trabajamos.html" class="hover:text-navy dark:hover:text-white transition">Cómo trabajamos</a>
+        <a href="contacto.html" aria-current="page" class="px-5 py-2.5 rounded-full bg-navy text-white dark:bg-platinum dark:text-navy font-semibold">Contacto</a>
       </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="themeBtn" type="button" class="cursor-pointer h-9 px-3 rounded-full border border-steel/30 dark:border-platinum/20 text-xs font-medium text-steel dark:text-platinum hover:bg-platinum/50 dark:hover:bg-navy-card transition" aria-label="Cambiar entre tema claro y oscuro">
+          Oscuro
+        </button>
+        <button id="navToggle" type="button" class="md:hidden cursor-pointer w-10 h-10 rounded-full border border-steel/30 dark:border-platinum/20 flex items-center justify-center text-base text-navy dark:text-platinum" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+          ☰
+        </button>
+      </div>
     </div>
+
+    <nav id="mobileNav" class="hidden md:hidden border-t border-steel/15 dark:border-platinum/10 bg-white dark:bg-navy px-5 py-4" aria-label="Navegación móvil">
+      <ul class="flex flex-col gap-3 text-sm font-medium text-steel dark:text-digital">
+        <li><a href="nosotros.html" class="block py-1.5 hover:text-navy dark:hover:text-white">Nosotros</a></li>
+        <li><a href="servicios.html" class="block py-1.5 hover:text-navy dark:hover:text-white">Servicios</a></li>
+        <li><a href="como-trabajamos.html" class="block py-1.5 hover:text-navy dark:hover:text-white">Cómo trabajamos</a></li>
+        <li><a href="contacto.html" aria-current="page" class="block py-1.5 font-semibold text-navy dark:text-white">Contacto</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
-    <section class="page-header">
-      <div class="container">
-        <h1 class="page-header__title">Contacto</h1>
-        <p class="page-header__intro">Cuéntanos qué necesita tu negocio o institución. Te responderemos para coordinar una conversación y entender el alcance del proyecto.</p>
+    <section class="py-14 sm:py-18 bg-platinum/45 dark:bg-navy-soft border-b border-steel/15 dark:border-platinum/10">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <p class="font-mono-tech text-xs uppercase tracking-[0.18em] text-steel dark:text-digital mb-3">Conversemos</p>
+        <h1 class="font-display text-4xl sm:text-5xl font-bold tracking-tight text-navy dark:text-white mb-4">Contacto</h1>
+        <p class="text-base sm:text-lg text-steel dark:text-platinum/80 max-w-2xl">
+          Cuéntanos qué necesita tu negocio o institución. Te responderemos para coordinar una conversación y entender el alcance del proyecto.
+        </p>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container contact">
-        <form class="form" id="contactForm" novalidate>
-          <div class="form__row">
+    <section class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <form id="contactForm" class="lg:col-span-7 space-y-5" novalidate>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <div class="form__field">
-              <label for="nombre">Nombre</label>
-              <input type="text" id="nombre" name="nombre" autocomplete="name" required>
-              <span class="form__error" aria-live="polite"></span>
+              <label for="nombre" class="block text-sm font-medium text-navy dark:text-platinum mb-1.5">Nombre</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" required class="w-full px-4 py-3 rounded-lg border border-steel/35 dark:border-platinum/20 bg-white dark:bg-navy-soft text-sm text-navy dark:text-white">
+              <span class="form__error block mt-1.5 text-xs font-medium text-red-700 dark:text-red-400" aria-live="polite"></span>
             </div>
+
             <div class="form__field">
-              <label for="correo">Correo electrónico</label>
-              <input type="email" id="correo" name="correo" autocomplete="email" required>
-              <span class="form__error" aria-live="polite"></span>
+              <label for="correo" class="block text-sm font-medium text-navy dark:text-platinum mb-1.5">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" autocomplete="email" required class="w-full px-4 py-3 rounded-lg border border-steel/35 dark:border-platinum/20 bg-white dark:bg-navy-soft text-sm text-navy dark:text-white">
+              <span class="form__error block mt-1.5 text-xs font-medium text-red-700 dark:text-red-400" aria-live="polite"></span>
             </div>
-          </div>
-          <div class="form__field">
-            <label for="organizacion">Negocio o institución (opcional)</label>
-            <input type="text" id="organizacion" name="organizacion" autocomplete="organization">
-            <span class="form__error" aria-live="polite"></span>
-          </div>
-          <div class="form__field">
-            <label for="mensaje">¿Qué necesitas?</label>
-            <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
-            <span class="form__error" aria-live="polite"></span>
           </div>
 
-          <button type="submit" class="btn btn--dark">Enviar mensaje</button>
-          <p class="form__status" id="formStatus" role="status"></p>
+          <div class="form__field">
+            <label for="organizacion" class="block text-sm font-medium text-navy dark:text-platinum mb-1.5">Negocio o institución (opcional)</label>
+            <input type="text" id="organizacion" name="organizacion" autocomplete="organization" class="w-full px-4 py-3 rounded-lg border border-steel/35 dark:border-platinum/20 bg-white dark:bg-navy-soft text-sm text-navy dark:text-white">
+            <span class="form__error block mt-1.5 text-xs font-medium text-red-700 dark:text-red-400" aria-live="polite"></span>
+          </div>
+
+          <div class="form__field">
+            <label for="mensaje" class="block text-sm font-medium text-navy dark:text-platinum mb-1.5">¿Qué necesitas?</label>
+            <textarea id="mensaje" name="mensaje" rows="6" required class="w-full px-4 py-3 rounded-lg border border-steel/35 dark:border-platinum/20 bg-white dark:bg-navy-soft text-sm text-navy dark:text-white"></textarea>
+            <span class="form__error block mt-1.5 text-xs font-medium text-red-700 dark:text-red-400" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="cursor-pointer px-7 py-3.5 rounded-full bg-navy text-white dark:bg-platinum dark:text-navy text-sm font-semibold hover:opacity-90 transition">
+            Enviar mensaje
+          </button>
+          <p id="formStatus" class="text-sm font-medium text-steel dark:text-digital" role="status"></p>
         </form>
 
-        <aside class="contact__info">
-          <h2 class="contact__title">Otras formas de contactarnos</h2>
-          <dl>
-            <dt>WhatsApp</dt>
-            <dd>+591 70000000</dd>
-            <dt>Correo</dt>
-            <dd>contacto@srmdevs.com</dd>
-            <dt>Ubicación</dt>
-            <dd>Santa Cruz de la Sierra, Bolivia</dd>
-          </dl>
+        <aside class="lg:col-span-5">
+          <div class="rounded-2xl border border-steel/20 dark:border-platinum/12 bg-platinum/40 dark:bg-navy-soft p-7 sm:p-8 space-y-6">
+            <h2 class="font-display text-2xl font-semibold text-navy dark:text-white">Otras formas de contactarnos</h2>
+            <dl class="space-y-4 text-sm">
+              <div class="pb-4 border-b border-steel/15 dark:border-platinum/10">
+                <dt class="font-mono-tech text-xs uppercase tracking-wider text-steel dark:text-digital mb-1">WhatsApp</dt>
+                <dd><a href="https://wa.me/59170000000" target="_blank" rel="noopener noreferrer" class="font-medium text-navy dark:text-white hover:underline">+591 70000000</a></dd>
+              </div>
+              <div class="pb-4 border-b border-steel/15 dark:border-platinum/10">
+                <dt class="font-mono-tech text-xs uppercase tracking-wider text-steel dark:text-digital mb-1">Correo</dt>
+                <dd><a href="mailto:contacto@srmdevs.com" class="font-medium text-navy dark:text-white hover:underline">contacto@srmdevs.com</a></dd>
+              </div>
+              <div>
+                <dt class="font-mono-tech text-xs uppercase tracking-wider text-steel dark:text-digital mb-1">Ubicación</dt>
+                <dd class="font-medium text-navy dark:text-white">Santa Cruz de la Sierra, Bolivia</dd>
+              </div>
+            </dl>
+          </div>
         </aside>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <img src="img/logo-srm-devs.png" alt="SRM DEVs" width="141" height="36">
-        <p>Desarrollo web para negocios e instituciones de Santa Cruz de la Sierra.</p>
+  <footer class="bg-navy text-platinum border-t border-platinum/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+      <div class="md:col-span-5 space-y-3">
+        <img src="img/logo-srm-devs.png" alt="SRM DEVs" width="141" height="36" class="h-9 w-auto brightness-0 invert">
+        <p class="text-sm text-digital max-w-xs">Desarrollo web para negocios e instituciones de Santa Cruz de la Sierra.</p>
       </div>
-
-      <nav aria-label="Navegación del pie de página">
-        <ul class="footer__nav">
-          <li><a href="index.html">Inicio</a></li>
-          <li><a href="nosotros.html">Nosotros</a></li>
-          <li><a href="servicios.html">Servicios</a></li>
-          <li><a href="como-trabajamos.html">Cómo trabajamos</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
+      <nav class="md:col-span-4" aria-label="Navegación del pie de página">
+        <ul class="space-y-2 text-sm text-platinum/80">
+          <li><a href="index.html" class="hover:text-white transition">Inicio</a></li>
+          <li><a href="nosotros.html" class="hover:text-white transition">Nosotros</a></li>
+          <li><a href="servicios.html" class="hover:text-white transition">Servicios</a></li>
+          <li><a href="como-trabajamos.html" class="hover:text-white transition">Cómo trabajamos</a></li>
+          <li><a href="contacto.html" class="hover:text-white transition">Contacto</a></li>
         </ul>
       </nav>
-
-      <div class="footer__contact">
-        <p>+591 70000000</p>
-        <p>contacto@srmdevs.com</p>
+      <div class="md:col-span-3 space-y-2 text-sm text-platinum/80 font-mono-tech">
+        <p><a href="tel:+59170000000" class="hover:text-white transition">+591 70000000</a></p>
+        <p><a href="mailto:contacto@srmdevs.com" class="hover:text-white transition">contacto@srmdevs.com</a></p>
       </div>
     </div>
-
-    <div class="container footer__bottom">
-      <p>© <span id="year">2026</span> SRM DEVs, de Serrano, Ruiz y Moreno.</p>
+    <div class="border-t border-platinum/10">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-5 text-xs text-digital font-mono-tech">
+        <p>© <span id="year">2026</span> SRM DEVs, de Serrano, Ruiz y Moreno.</p>
+      </div>
     </div>
   </footer>
 
